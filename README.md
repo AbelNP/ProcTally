@@ -96,3 +96,7 @@ Requires 64-bit Windows 10 or 11 with the built-in .NET Framework 4.x. No admini
 ## Build
 
 Run `build.bat`. It uses the C# compiler included with Windows, so no SDK is needed. The self-test is in `tests/SelfTest.cs`.
+
+## License ｜ 授權
+
+[MIT](LICENSE)
